@@ -51,6 +51,14 @@
         "source": "url",
         "url": "https://github.com/fullo/claude-thinking-habit.git"
       }
+    },
+    {
+      "name": "deco-mcp",
+      "description": "Manage TP-Link Deco mesh routers from Claude Code over the local API. Bundles an MCP server, three read-only diagnostic agents, and the deco-network skill.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/fullo/deco-mcp.git"
+      }
     }
   ]
 }
