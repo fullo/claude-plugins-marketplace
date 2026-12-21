@@ -12,6 +12,8 @@ Marketplace di plugin per Claude Code di Francesco Fullone / Daruma Consulting.
 | **adversarial-verify** | Verifica adversarial del codice — metodologia Chain-of-Verification (CoV) per code review rigorosa, decomposizione scettica dei claim, e rilevamento bug basato su evidenze |
 | **adversarial-thinking** | Compagno di pensiero adversarial — metodo socratico, cognitive forcing, desirable difficulties. Rende il pensiero piu' difficile, non piu' facile. |
 | **thinking-habit** | Profilatore cognitivo — scopre come pensi attraverso 5 dimensioni (canale, strategia, direzione, medium, logica), traduce i prompt nel tuo stile, e media la comunicazione tra profili diversi. |
+| **deco-mcp** | Gestione dei router mesh TP-Link Deco da Claude Code tramite l'API locale: server MCP, tre agenti diagnostici in sola lettura e la skill deco-network. |
+| **inkwell** | Usare Inkwell, il motore di inferenza locale per Inkling-2-Mini, da Claude Code: Claude coordina e Inkling scrive il codice, con checkpoint della cache, sessioni con nome e ripresa dopo un loop di ragionamento. |
 
 ## Aggiungere il marketplace
 
@@ -54,6 +56,7 @@ claude plugin update writing-assistant@fullo-plugins
 claude plugin update adversarial-verify@fullo-plugins
 claude plugin update sustainable-manager@fullo-plugins
 claude plugin update sustainable-code-skill-setup@fullo-plugins
+claude plugin update inkwell@fullo-plugins
 ```
 
 > **Nota:** il sistema plugin usa gli hash dei commit git come versione. Non c'e notifica automatica di nuove versioni — esegui i comandi sopra periodicamente per restare aggiornato. Dopo ogni aggiornamento e necessario riavviare Claude Code.

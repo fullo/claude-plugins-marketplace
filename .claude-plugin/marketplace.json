@@ -59,6 +59,14 @@
         "source": "url",
         "url": "https://github.com/fullo/deco-mcp.git"
       }
+    },
+    {
+      "name": "inkwell",
+      "description": "Use Inkwell, the local inference engine for Inkling-2-Mini, from Claude Code: Claude coordinates and Inkling writes, with prefix cache checkpoints, named sessions and resume after a reasoning loop.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/fullo/inkwell.git"
+      }
     }
   ]
 }
